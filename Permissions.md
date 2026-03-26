@@ -1,0 +1,4 @@
+Superadmin & Admin — identical access everywhere. Admin can't delete employees (only superadmin can terminate). Both can do everything else: manage users, salary structures, generate payroll, approve leaves.
+HR — same as admin except cannot delete/terminate employees. Full access to leaves, balances, attendance, salary, and payroll. This is the primary operational role.
+Manager — a limited privileged role. Can view all employees and all leaves, and can approve/reject leave requests for their team. Cannot touch salary, payroll, or leave balance allocation. Cannot see other managers' attendance records.
+Employee — the most restricted. Can only see and act on their own data: their own profile (via /me), their own leaves (apply + cancel pending), their own attendance (clock in/out + WFH), and their own leave balance. Has no visibility into other employees, salary structures, or payroll.
